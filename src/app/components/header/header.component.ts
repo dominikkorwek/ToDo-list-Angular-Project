@@ -28,7 +28,7 @@ export class HeaderComponent{
 
 
   toggleAddTask() {
-    this.uiService.togleAddTask();
+    this.uiService.toggleAddTask();
   }
 
   hasRoute(route: string){
